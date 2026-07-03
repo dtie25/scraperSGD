@@ -1,0 +1,16 @@
+.env
+credentials.json
+dist/
+build/
+doc/
+dados_extraidos.txt
+debug_html.txt
+*.png
+__pycache__/
+*.pyc
+
+# Repositório é só uma "prateleira" de Releases (.exe) via GitHub Releases,
+# o código-fonte não é publicado aqui.
+main.py
+scraper-sgd.spec
+requirements.txt
